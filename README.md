@@ -4,6 +4,14 @@ A live metro network control room with an interactive map, shortest-path journey
 
 **Live demo:** https://ayo-2010.github.io/transit-lab/
 
+## Screenshots
+
+### Homepage
+![Homepage](./assets/screenshots/homepage.png)
+
+### Mobile view
+![Mobile view](./assets/screenshots/mobile.png)
+
 ## Features
 
 - Four-line, fourteen-station SVG metro map with hover labels and keyboard-selectable stations
